@@ -49,7 +49,7 @@ _//NOTE more coming soon_
 
 [R:0xd2,L:4] - ... 23/24/25 4f 00 00
 
-//NOTE all above was written by pwjones. All below was written by CDFalcon.
+**//NOTE all above was written by pwjones. All below was written by CDFalcon.**
 
 [R:0xd6,L:4] - Helmet
 
