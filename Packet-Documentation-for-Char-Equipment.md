@@ -48,3 +48,19 @@ _//NOTE more coming soon_
 [R:0xc8,L:2] - Last World ID(last world visited)
 
 [R:0xd2,L:4] - ... 23/24/25 4f 00 00
+
+//NOTE all above was written by pwjones. All below was written by CDFalcon.
+
+[R:0xd6,L:4] - Helmet
+
+[R:0xda,L:4] - ...
+
+[R:0xdd,L:4] - Neck/Shoulders
+
+[R:0xe2,L:4] - ...
+
+[R:0xe6,L:4] - Shirt(none default)
+
+[R:0xea,L:4] - ...
+
+[R:0xed,L:4] - Legs(none default)
