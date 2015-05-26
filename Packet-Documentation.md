@@ -14,7 +14,7 @@ The last 2, sometimes 3 lines of each section are for the char's currently equip
 
 Written by CDFalcon.
 
-_//NOTE: this is a "Plain English" text, a full, boring documentation is below(posted by pwjones and CDFalcon). This is for the "basic minifigure" with no gear._
+_//NOTE: this is a "Plain English" text, a full, boring documentation is below(posted by pwjones and CDFalcon)._
 
 **Proper Documentation**
 _//NOTE more coming soon_
@@ -49,7 +49,7 @@ _//NOTE more coming soon_
 
 [R:0xd2,L:4] - ... 23/24/25 4f 00 00
 
-**//NOTE all above was written by pwjones. All below was written by CDFalcon.**
+_**//NOTE all above was written by pwjones. All below was written by CDFalcon.**_
 
 [R:0xd6,L:4] - Helmet
 
