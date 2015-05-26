@@ -59,8 +59,8 @@ _//NOTE more coming soon_
 
 [R:0xe2,L:4] - ...
 
-[R:0xe6,L:4] - Shirt(none default)
+[R:0xe6,L:4] - Shirt(non default)
 
 [R:0xea,L:4] - ...
 
-[R:0xed,L:4] - Legs(none default)
+[R:0xed,L:4] - Legs(non default)
