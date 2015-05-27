@@ -1,4 +1,4 @@
-first download the server software from the most known website timtechsoftware.com >Lego Universe> Lego Universe Downloads. download the file named "Lego Universe Server 0.6(compiled, Windows only)" *A MAC VERSION IS IN PROGRESS*
+first download the server software from the most known website timtechsoftware.com >Lego Universe> Lego Universe Downloads ([link](http://bit.ly/lu-d)). download the file named "Lego Universe Server 0.6(compiled, Windows only)" *A MAC VERSION IS IN PROGRESS*
 If you would like to download 0.6.1, download the source version. *The compiled version is missing some files*
 
 **DOWNLOAD THE VISUAL REDISTRUTABLE FILES FROM HERE: http://www.microsoft.com/en-us/download/details.aspx?id=30679 AND RUN THEM... only one is needed and going to work but try running all three until you get the right one for your system version**
@@ -27,3 +27,4 @@ yourpassword (enter)
 FINALLY! you can start the client and play! ENJOY LUNI!
 
 
+P.S. Do not use the register command on server versions 0.5.1 and below; any username/password will work.
