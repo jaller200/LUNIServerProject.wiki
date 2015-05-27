@@ -20,9 +20,9 @@ Now back to XAMPP! you can click Start beside both Apache and MySQL. Make sure S
 
 Finally you're done and you can run your LUNI server (PHEW!) 
 Once you've started it type:
-register<enter>
-yourusername<enter>
-yourpassword<enter>
+register     (enter)
+yourusername (enter)
+yourpassword (enter)
 
 FINALLY! you can start the client and play! ENJOY LUNI!
 
