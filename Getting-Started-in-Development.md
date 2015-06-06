@@ -8,7 +8,11 @@ For more information, please see the [readme.md](https://github.com/jaller200/LU
 
 ##Resources you’ll need
 
-This information is available on the [readme.md](https://github.com/jaller200/LUNIServerProject/blob/master/README.md)
+
+* [Visual Studio 2013](https://www.visualstudio.com/downloads/download-visual-studio-vs) (community/express will work fine)
+* [XAMPP](https://www.apachefriends.org/index.html) or similar WAMP stack (specifically a MySQL server and the ability to set it up with the LUNI software)
+* LUNI Compatable LEGO Universe client for testing ([Nexus2 (Direct Download)](http://timtechsoftware.com/lu/nexus2.zip) client suggested)
+
 
 ##Learning Tools and Concepts (Tutorials)
 
