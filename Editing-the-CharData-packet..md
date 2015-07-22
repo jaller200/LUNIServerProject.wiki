@@ -11,7 +11,7 @@ In order to change your gear to play as a new char ingame, you must use the Unst
 
 **Editing world_2a.bin**
 
-4: Now it is time to edit world_2a.bin to change the gear of your char. We have created a character for you to use for the time being. It is a character wearing Color-Variant Assembly Armor. He also is a mythran(you can change this by changing your GMLevel to 0x01)
+4: Now it is time to edit world_2a.bin to change the gear of your char. We have created a character for you to use for the time being. It is a character wearing Color-Variant Assembly Armor. He also is a mythran(you can change this by changing your GMLevel to 0x00)
 
 5: In order to change your gear, you first must use Control-F(the find command, Command-F on a Mac) to find the equipped gear. I have placed the ID of the gear here for your convince:
 Head: 12962,
