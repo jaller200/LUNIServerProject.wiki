@@ -22,5 +22,8 @@ Legs: 12949
 6: Replace these items with ones of your choice. You can find all items you need here, at this object list:
 https://www.dropbox.com/s/ckczcgiz9vp2a8u/objects.xml?dl=0
 
-7: Save the file, and have fun!
+7: Change "CharName" to your player's name. It is on the second line.
+
+8: Save the file, and have fun!
+
 **Written by CDFalcon for public use**
