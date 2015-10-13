@@ -10,4 +10,4 @@ Users such as CDFalcon, KnightofFaith, and mater06 are newer to the project but 
 
 This Git was then made to bring more organization and development to the project and we hope this git becomes a main hub for LUNI.
 
-+ Under GPLv3 it is permissible to modify and redistribute files without explicit permission from the owner
+(*) Under GPLv3 it is permissible to modify and redistribute files without explicit permission from the owner
